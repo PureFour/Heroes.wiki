@@ -1,2 +1,2 @@
-Welcome to the Heroes wiki!
+<style= "text-align: center;">Welcome to the Heroes wiki!<>
 
